@@ -114,8 +114,18 @@ figure { margin: 0; }
   display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 48px;
 }
 .hero-text { display: flex; flex-direction: column; gap: 18px; max-width: 760px; }
-.hero h1 { font-size: clamp(68px, 12vw, 156px); line-height: .9; letter-spacing: -0.01em; }
-.hero-lead { font-size: clamp(19px, 2vw, 24px); color: var(--linen); max-width: 30em; }
+.hero h1 {
+  font-size: clamp(68px, 12vw, 156px); line-height: .9; letter-spacing: -0.01em;
+  text-shadow: 0 1px 2px rgba(14, 24, 18, .45), 0 3px 16px rgba(14, 24, 18, .55), 0 8px 48px rgba(14, 24, 18, .5);
+}
+.hero-lead {
+  font-size: clamp(19px, 2vw, 24px); color: var(--linen); max-width: 30em;
+  text-shadow: 0 1px 2px rgba(14, 24, 18, .7), 0 2px 14px rgba(14, 24, 18, .6);
+}
+.hero .btn-line { filter: drop-shadow(0 1px 6px rgba(14, 24, 18, .5)); }
+.top:not(.solid) .brand span,
+.top:not(.solid) .menu a:not(.btn) { text-shadow: 0 1px 2px rgba(14, 24, 18, .55), 0 2px 12px rgba(14, 24, 18, .5); }
+.top:not(.solid) .brand img { filter: drop-shadow(0 1px 6px rgba(14, 24, 18, .5)); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
 .next {
   display: flex; flex-direction: column; gap: 2px;
