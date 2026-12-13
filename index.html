@@ -1,87 +1,212 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome OM</title>
-  <link rel="icon" href="logo3Zoom.png" type="image/png">
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome OM · Yoga Vinyasa et Yin à Bridel et Arlon</title>
+  <meta name="description" content="Olivia Leroy, professeure de yoga : cours de Vinyasa et de Yin Yoga dans sa salle de yoga à Bridel et à l'Espace Aceso d'Arlon.">
+  <meta name="theme-color" content="#14211A">
+  <link rel="canonical" href="https://welcomeom.eu/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://welcomeom.eu/">
+  <meta property="og:title" content="Welcome OM · Yoga avec Olivia Leroy">
+  <meta property="og:description" content="Découvrez le yoga Vinyasa et bien plus encore, à Bridel et à Arlon.">
+  <meta property="og:image" content="https://welcomeom.eu/img/apercu.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/olivia-soleil.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="navbar">
-    <div class="navbar-container">
-      <img src="logo3Zoom.png" alt="Logo Welcome OM" class="logo" />
-      <a href="index.html">Om</a>
-      <a href="schedule.html">Cours</a>
-      <a href="contact.html">Contact</a>
-    </div>
+
+  <header class="top">
+    <a class="brand" href="#accueil" aria-label="Welcome OM, retour en haut de page">
+      <img src="img/logo.svg" alt="" width="74" height="47">
+      <span>Welcome OM</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <a href="#olivia">Olivia</a>
+      <a href="#pratique">Ma pratique</a>
+      <a href="#cours">Cours</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-line" href="#contact">Réserver</a>
+    </nav>
   </header>
-  <section class="hero">
-    <div class="hero-text">
-      <h1>Welcome OM</h1>
-      <h2>Découvrez le yoga Vinyasa et bien plus encore</h2>
-    </div>
-  </section>
-  <main class="about">
-    <section class="about-section">
-      <div class="about-block">
-        <img src="rocher_revers.jpg" alt="bouda" class="about-image reveal" />
-          <div class="about-text">
-            <p class="reveal">
-              Je m'appelle Olivia Leroy, professeure de yoga depuis 3 ans et pratiquante passionnée depuis 7 ans.
-              Avant de me tourner vers le yoga, j’ai été professeure de Pilates, de Spinning et de renforcement
-              musculaire. Ce parcours m’a permis de développer une approche du mouvement à la fois précise,
-              fluide et respectueuse du corps.
-            </p>
-            <p class="reveal">
-              Aujourd’hui, je vous accueille dans ma salle de yoga à Bridel, un espace intime et apaisant, chez moi,
-              où chaque séance devient une parenthèse de reconnexion à soi.
-            </p>
+
+  <main>
+
+    <section class="hero px" id="accueil">
+      <img class="px-img" data-parallax="0.14" src="img/olivia-soleil.webp" width="1024" height="683" alt="Olivia en posture du triangle, face au soleil couchant, au milieu des pins" fetchpriority="high">
+      <div class="hero-in wrap">
+        <div class="hero-text">
+          <h1>Welcome OM</h1>
+          <p class="hero-lead">Découvrez le yoga Vinyasa et bien plus encore</p>
+          <div class="actions">
+            <a class="btn" href="#cours">Voir les cours</a>
+            <a class="btn btn-line" href="#contact">Contact</a>
           </div>
+        </div>
+        <a class="next" href="#cours" hidden>
+          <span class="next-k">Prochain cours</span>
+          <span class="next-when"></span>
+          <span class="next-what"></span>
+        </a>
       </div>
     </section>
-  </main>
-      <section class="vinyasa-section">
-        <div class="vinyasa-content">
-          <div class="titre-vinyasa">
-            <span class="slide-left">Ma pratique :</span>
-            <span class="slide-right">le Vinyasa</span>
-          </div>
-          <h3 class="reveal">Le Vinyasa yoga est une pratique fluide et dynamique qui synchronise le mouvement et la respiration</h3>
-          <p class="reveal">Elle vous permet de :</p>
-          <ul class="reveal">
-            <li class="reveal">Développer votre force, votre souplesse et votre équilibre</li>
-            <li class="reveal">Apaiser le mental tout en cultivant l’énergie vitale</li>
-            <li class="reveal">Créer une véritable union entre corps, souffle et esprit</li>
-          </ul>
-          <h3 class="reveal">Une expérience complète pour nourrir le corps et l’âme</h3>
-          <p class="reveal">Chaque séance inclut :</p>
-          <ul class="reveal">
-            <li class="reveal">Des exercices de pranayama pour harmoniser votre énergie</li>
-            <li class="reveal">Des moments de méditation pour cultiver l’ancrage et la pleine conscience</li>
-            <li class="reveal">Des chants de mantras accompagnés à l’harmonium pour élever votre vibration et ouvrir le cœur</li>
-          </ul>
-        </div>
-      </section>
-      <section class ="yin">
-        <h3 class="reveal">Nouveauté : Yin Yoga à partir de septembre</h3>
-        <p class="reveal">En complément du Vinyasa, j’aurai le plaisir de proposer à partir de septembre des séances de Yin Yoga.</p>
-        <p class="reveal">Une pratique lente, profonde et introspective, idéale pour relâcher les tensions et se régénérer en douceur.</p>
-      </section>
-    
 
-  <footer class="site-footer">
-    <div class="footer-content">
-      <p><strong>Espace Aceso :</strong> Route de Bastogne, 141, 6700 Arlon</p>
-      <p><strong>Bridel :</strong> 28A, Rue des Bouleaux, 8118 Bridel</p>
-      <p><strong>Téléphone :</strong> <a href="tel:+352661652898">+352 661 652 898</a></p>
-      <p><strong>Email :</strong> <a href="mailto:yogawelcomeom@gmail.com">yogawelcomeom@gmail.com</a></p>
-      <p><strong>Instagram :</strong> <a href="https://instagram.com/welcomeom.yoga" target="_blank">@welcomeom.yoga</a></p>
+    <section class="about band" id="olivia">
+      <div class="wrap about-grid">
+        <figure class="about-photo">
+          <img src="img/olivia-rocher.webp" width="800" height="1200" loading="lazy" alt="Olivia Leroy en méditation sur un rocher, en fin de journée">
+        </figure>
+        <div class="about-text">
+          <h2>Olivia Leroy</h2>
+          <p>Je m'appelle Olivia Leroy, professeure de yoga depuis 5 ans et pratiquante passionnée depuis 9 ans. Avant de me tourner vers le yoga, j’ai été professeure de Pilates, de Spinning et de renforcement musculaire. Ce parcours m’a permis de développer une approche du mouvement à la fois précise, fluide et respectueuse du corps.</p>
+          <p>Aujourd’hui, je vous accueille dans ma salle de yoga à Bridel, un espace intime et apaisant, chez moi, où chaque séance devient une parenthèse de reconnexion à soi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pratique px" id="pratique">
+      <img class="px-img" data-parallax="0.12" src="img/olivia-mains.webp" width="1024" height="683" loading="lazy" alt="">
+      <div class="wrap pratique-in">
+        <h2>Ma pratique : le Vinyasa</h2>
+        <div class="pratique-cols">
+          <div>
+            <h3>Le Vinyasa yoga est une pratique fluide et dynamique qui synchronise le mouvement et la respiration</h3>
+            <p class="k">Elle vous permet de :</p>
+            <ul class="list">
+              <li>Développer votre force, votre souplesse et votre équilibre</li>
+              <li>Apaiser le mental tout en cultivant l’énergie vitale</li>
+              <li>Créer une véritable union entre corps, souffle et esprit</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Une expérience complète pour nourrir le corps et l’âme</h3>
+            <p class="k">Chaque séance inclut :</p>
+            <ul class="list">
+              <li>Des exercices de pranayama pour harmoniser votre énergie</li>
+              <li>Des moments de méditation pour cultiver l’ancrage et la pleine conscience</li>
+              <li>Des chants de mantras accompagnés à l’harmonium pour élever votre vibration et ouvrir le cœur</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="yin band" id="yin">
+      <div class="wrap yin-grid">
+        <div class="yin-text">
+          <h2>Le Yin Yoga</h2>
+          <p>En complément du Vinyasa, j’ai le plaisir de proposer des séances de Yin Yoga.</p>
+          <p>Une pratique lente, profonde et introspective, idéale pour relâcher les tensions et se régénérer en douceur.</p>
+        </div>
+        <figure class="yin-photo">
+          <div class="px">
+            <img class="px-img" data-parallax="0.1" src="img/studio-bridel-1000.webp" srcset="img/studio-bridel-1000.webp 1000w, img/studio-bridel-1800.webp 1800w" sizes="(min-width: 900px) 58vw, 100vw" width="1800" height="1350" loading="lazy" alt="Ma salle de yoga à Bridel : bougies, bouddha, bol chantant, brique et tapis">
+          </div>
+          <figcaption>Ma salle de yoga à Bridel</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cours band" id="cours">
+      <div class="wrap">
+        <h2>Planning des Cours</h2>
+        <div class="lieux">
+          <article class="lieu" data-lieu="Bridel">
+            <div class="lieu-head">
+              <h3>Bridel</h3>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=28A+Rue+des+Bouleaux+8118+Bridel" target="_blank" rel="noopener">Itinéraire</a>
+            </div>
+            <p class="addr">28A, Rue des Bouleaux, 8118 Bridel</p>
+            <table>
+              <thead><tr><th scope="col">Jour</th><th scope="col">Heure</th><th scope="col">Type de Yoga</th></tr></thead>
+              <tbody>
+                <tr data-day="1" data-start="18:30" data-name="Yin Yoga"><td>Lundi</td><td>18h30 - 19h45</td><td>Yin Yoga</td></tr>
+                <tr data-day="2" data-start="08:15" data-name="Morning Flow - Vitalité"><td>Mardi</td><td>8h15 - 9h15</td><td>Morning Flow - Vitalité</td></tr>
+                <tr data-day="2" data-start="18:30" data-name="Vinyasa Dynamique"><td>Mardi</td><td>18h30 - 20h00</td><td>Vinyasa Dynamique</td></tr>
+                <tr data-day="5" data-start="09:00" data-name="Yin - Détente de fin de semaine"><td>Vendredi</td><td>9h00 - 10h15</td><td>Yin - Détente de fin de semaine</td></tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="lieu" data-lieu="Arlon">
+            <div class="lieu-head">
+              <h3>Arlon</h3>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Route+de+Bastogne+141+6700+Arlon" target="_blank" rel="noopener">Itinéraire</a>
+            </div>
+            <p class="addr">Espace Aceso, Route de Bastogne, 141, 6700 Arlon</p>
+            <table>
+              <thead><tr><th scope="col">Jour</th><th scope="col">Heure</th><th scope="col">Type de Yoga</th></tr></thead>
+              <tbody>
+                <tr data-day="3" data-start="19:00" data-name="Vinyasa Dynamique"><td>Mercredi</td><td>19h00 - 20h30</td><td>Vinyasa Dynamique</td></tr>
+                <tr data-day="4" data-start="19:00" data-name="Vinyasa Dynamique"><td>Jeudi</td><td>19h00 - 20h30</td><td>Vinyasa Dynamique</td></tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact px" id="contact">
+      <img class="px-img" data-parallax="0.12" src="img/olivia-dos.webp" width="1024" height="1536" loading="lazy" alt="">
+      <div class="wrap contact-in">
+        <div class="contact-title">
+          <h2>Contact</h2>
+          <p>Welcome OM<br>Olivia Leroy</p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <a href="tel:+352661652898">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <span><small>Téléphone</small>+352 661 652 898</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:yogawelcomeom@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+              <span><small>Email</small>yogawelcomeom@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com/welcomeom.yoga" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+              <span><small>Instagram</small>@welcomeom.yoga</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <a class="brand" href="#accueil" aria-label="Welcome OM, retour en haut de page">
+        <img src="img/logo.svg" alt="" width="94" height="60">
+        <span>Welcome OM</span>
+      </a>
+      <div>
+        <p><strong>Espace Aceso :</strong> Route de Bastogne, 141, 6700 Arlon</p>
+        <p><strong>Bridel :</strong> 28A, Rue des Bouleaux, 8118 Bridel</p>
+      </div>
+      <div>
+        <p><strong>Téléphone :</strong> <a href="tel:+352661652898">+352 661 652 898</a></p>
+        <p><strong>Email :</strong> <a href="mailto:yogawelcomeom@gmail.com">yogawelcomeom@gmail.com</a></p>
+        <p><strong>Instagram :</strong> <a href="https://instagram.com/welcomeom.yoga" target="_blank" rel="noopener">@welcomeom.yoga</a></p>
+      </div>
     </div>
-    <p class="footer-credit">&copy; 2025 Welcome OM – Tous droits réservés</p>
+    <p class="credit wrap">&copy; <span id="annee">2026</span> Welcome OM – Tous droits réservés</p>
   </footer>
-  <script src="script.js"></script>
-  
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
